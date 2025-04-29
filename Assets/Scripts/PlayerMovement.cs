@@ -3,17 +3,12 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-    PlayerInput inputActions;
-
-    private void OnEnable()
-    {
-        
-    }
+    InputAction moveAction;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        inputActions = GetComponent<PlayerInput>();
+        moveAction = InputSystem.actions.FindAction("Move");
     }
 
     // Update is called once per frame
