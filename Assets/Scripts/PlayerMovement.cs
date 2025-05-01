@@ -9,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
     bool isGrounded = false;
+    [SerializeField] float jumpForceAmount = 1f;
     [SerializeField] Transform groundCheck;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -28,7 +29,7 @@ public class PlayerMovement : MonoBehaviour
         
         if(jumpAction.IsPressed() && isGrounded)
         {
-            Vector2 jumpValue = Vector2.up;
+            Vector2 jumpValue = Vector2.up * jumpForceAmount;
             rb.AddForce(jumpValue, ForceMode2D.Impulse);
         }
 

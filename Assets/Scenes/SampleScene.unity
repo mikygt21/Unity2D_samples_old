@@ -154,7 +154,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 2.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -286,7 +286,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb0dec6401a786e449feda96a77aac32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  horizontalMovementMultiplier: 5
+  horizontalMovementMultiplier: 5.5
+  jumpForceAmount: 1
   groundCheck: {fileID: 457414041}
 --- !u!1 &225713580
 GameObject:
