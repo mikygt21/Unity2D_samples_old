@@ -21,18 +21,11 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
     {
+        //Movement
         Vector2 movementValue = moveAction.ReadValue<Vector2>();
-        transform.position = transform.position + new Vector3(movementValue.x, 0f, 0f) * horizontalMovementMultiplier * Time.deltaTime;
-        
-        if(jumpAction.IsPressed() && isGrounded)
-        {
-            Vector2 jumpValue = Vector2.up * jumpForceAmount;
-            rb.AddForce(jumpValue, ForceMode2D.Impulse);
-        }
-
+        transform.position = transform.position + new Vector3(movementValue.x, 0f, 0f) * horizontalMovementMultiplier * Time.fixedDeltaTime;
         if (movementValue.x < 0f)
         {
             spriteRenderer.flipX = true;
@@ -41,10 +34,8 @@ public class PlayerMovement : MonoBehaviour
         {
             spriteRenderer.flipX = false;
         }
-    }
 
-    private void FixedUpdate()
-    {
+        //GroundCheck
         Collider2D hit = Physics2D.OverlapCircle(groundCheck.position, 0.2f, LayerMask.GetMask("Ground"));
         if (hit)
         {
@@ -53,6 +44,13 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             isGrounded = false;
+        }
+
+        //Jump
+        if (jumpAction.IsPressed() && isGrounded)
+        {
+            Vector2 jumpValue = Vector2.up * jumpForceAmount;
+            rb.AddForce(jumpValue, ForceMode2D.Impulse);
         }
     }
 
