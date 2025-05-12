@@ -2,23 +2,16 @@ using UnityEngine;
 
 public class SpawnerBlock : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] GameObject objectToSpawn;
+    [SerializeField] Transform spawnTr;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if(collision.gameObject.CompareTag("Player"))
         {
-            Debug.Log("Player hit");
+            Instantiate(objectToSpawn, spawnTr.position, Quaternion.identity);
+            GetComponent<BoxCollider2D>().enabled = false;
         }
     }
     
