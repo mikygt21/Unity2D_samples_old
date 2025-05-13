@@ -5,13 +5,8 @@ public class SpawnerBlock : MonoBehaviour
     [SerializeField] GameObject objectToSpawn;
     [SerializeField] Transform spawnTr;
     
-    SpriteRenderer spriteRenderer;
+    [SerializeField] SpriteRenderer spriteRenderer;
     [SerializeField] Sprite interactedSprite;
-
-    private void Start()
-    {
-        spriteRenderer = GetComponent<SpriteRenderer>();
-    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {

@@ -93,7 +93,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   objectToSpawn: {fileID: 6349318369873178246, guid: c0596b35a45a5374f83ba0c6d9de295c, type: 3}
   spawnTr: {fileID: 1451841928657161952}
-  interactedSprite: {fileID: 0}
+  spriteRenderer: {fileID: 3285734488373588163}
+  interactedSprite: {fileID: 1994266262, guid: 2672ee9e9626bf64ea6262f53441cd23, type: 3}
 --- !u!1 &2742449696849606686
 GameObject:
   m_ObjectHideFlags: 0
@@ -136,7 +137,6 @@ GameObject:
   - component: {fileID: 4603023918490561170}
   - component: {fileID: 3285734488373588163}
   - component: {fileID: 8887879667788429236}
-  - component: {fileID: 113319960859918477}
   m_Layer: 3
   m_Name: SpawnerBlock
   m_TagString: Untagged
@@ -262,18 +262,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &113319960859918477
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9055715742068181856}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11decc9c7afc43a4496a391f8f5bcdc6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  objectToSpawn: {fileID: 6349318369873178246, guid: c0596b35a45a5374f83ba0c6d9de295c, type: 3}
-  spawnTr: {fileID: 1451841928657161952}
-  interactedSprite: {fileID: 1994266262, guid: 2672ee9e9626bf64ea6262f53441cd23, type: 3}
