@@ -93,6 +93,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   objectToSpawn: {fileID: 6349318369873178246, guid: c0596b35a45a5374f83ba0c6d9de295c, type: 3}
   spawnTr: {fileID: 1451841928657161952}
+  interactedSprite: {fileID: 0}
 --- !u!1 &2742449696849606686
 GameObject:
   m_ObjectHideFlags: 0
@@ -275,3 +276,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   objectToSpawn: {fileID: 6349318369873178246, guid: c0596b35a45a5374f83ba0c6d9de295c, type: 3}
   spawnTr: {fileID: 1451841928657161952}
+  interactedSprite: {fileID: 1994266262, guid: 2672ee9e9626bf64ea6262f53441cd23, type: 3}
