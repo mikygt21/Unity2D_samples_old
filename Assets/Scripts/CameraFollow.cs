@@ -14,7 +14,7 @@ public class CameraFollow : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void LateUpdate()
     {
         Vector3 followedPosition = objectToFollow.position;
         transform.position = Vector3.Lerp(transform.position, new Vector3(followedPosition.x, followedPosition.y, initialZ), cameraFollowSpeed * Time.deltaTime);
